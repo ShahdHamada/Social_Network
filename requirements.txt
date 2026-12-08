@@ -1,8 +1,8 @@
-streamlit
-networkx
-numpy
-pandas
-matplotlib
-scikit-learn
-joblib
-pyvis
+streamlit>=1.40.0
+networkx>=3.2,<3.6
+numpy>=1.26.0,<2.3
+pandas>=2.2.0,<3.0
+matplotlib>=3.8.0,<3.11
+scikit-learn>=1.4.0,<1.8
+joblib>=1.3.0
+pyvis>=0.3.2
